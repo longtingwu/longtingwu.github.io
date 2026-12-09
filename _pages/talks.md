@@ -7,7 +7,7 @@ author_profile: true
 
 The following is a list of seminars, workshops and conferences where I have invited to give a talk (or talks).
 
-- 09.12.2026. Workshop on moduli spaces and their enumerative invariants, Morningside Center of Mathematics Chinese Academy of Sciences.
+- 09.12.2026. Workshop on moduli spaces and their enumerative invariants, Chinese Academy of Sciences.
 
 - 20.11.2026. Algebraic geometry seminar, Kyoto University.
 
